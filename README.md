@@ -1,6 +1,6 @@
  
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:203a43,100:2c5364&height=180&section=header&text=KITTO+JOSHUA&fontSize=45&fontColor=ffffff&fontAlignY=38&desc=Informatics+%7C+Computer+Science+%7C+Data+%26+Technology&descAlignY=58&descColor=67e8f9&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:203a43,100:2c5364&height=180&section=header&text=WELCOME+TO+MY+PROFILE&fontSize=40&fontColor=ffffff&fontAlignY=38&d" />
 </p>
 
 # Hi there, I'm Kitto Joshua 👋
@@ -56,8 +56,8 @@ A software project focused on improving hospital information management and supp
 
 ## Connect With Me
 
-- 💼 **LinkedIn:** [Add your LinkedIn profile URL]
-- 📧 **Email:** [Add your professional email]
+
+- 📧 **Email:** [kittojj@gmail.com]
 - 💻 **GitHub:** [github.com/KittoJoshua](https://github.com/KittoJoshua)
 
 <p align="center">
